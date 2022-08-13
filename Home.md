@@ -4,6 +4,8 @@ This datapack is also known as TE+, and it is "renewed" because the original ver
 
 TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it is really important that you download the correct version of the datapack for the Minecraft version you want.
 
+## DOWNLOAD
+* Planet Minecraft
 
 ## **INDEX**
 
