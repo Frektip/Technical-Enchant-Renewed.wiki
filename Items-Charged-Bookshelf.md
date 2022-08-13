@@ -1,4 +1,4 @@
-# Items-Charged Bookshelf
+# Charged Bookshelf
 
 **Obtaining:** Just drop 1 normal bookshelf while having at least 8 lapis lazuli in your inverntory.
 
