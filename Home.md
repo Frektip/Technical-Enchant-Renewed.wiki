@@ -1,0 +1,30 @@
+# **Welcome to the Technical Enchant+ Renewed Official wiki!!**
+
+This datapack is also known as TE+, and it is "renewed" because the original version was made by Hardel. However, this datapack is completelly different, with tons of original content to improve the experience while using this datapack.
+
+TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it is really important that you download the correct version of the datapack for the Minecraft version you want.
+
+
+## **INDEX**
+
+* Items
+  - Guide Book
+  - Charged Bookshelf
+  - Technical Anvil
+  - Birthday Potion
+
+* Main Mechanincs
+  - Enchanting system
+  - Merging system
+  - Extentions
+  - Admin Commands
+
+* New Enchantments
+  - Custom Enchantments
+  - Custom Curses
+  - Exceeded vanilla books
+
+* External Features
+  - Resource Pack
+  - Addons
+  - Complements
