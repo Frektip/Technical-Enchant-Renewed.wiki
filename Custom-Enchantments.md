@@ -33,15 +33,15 @@ Chopping | 1 | axe | It allows you to break wood related blocks in a 3x3 area |
 Excavator | 1 | shovel | It allows you to break shovel related blocks in a 3x3 area |
 Grand Tilling | 1 | hoe | It creates a 3x3 farmland surface|
 Harvesting+ | 1 | hoe | 290 |
-Haste | 2 | axe<br>pickaxe<br>shovel | 290 |
-Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris, you need to break one of those blocks first in order to<br>be able to break others of the same type around |
-Multicolor | 1 | shears | 290 |
-Replant | 1 | hoe | 290 |
+Haste | 2 | axe<br>pickaxe<br>shovel | While using these items you get hast effect. It increases by 1 per level |
+Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris, you need to break one of those blocks first in order to be able to break others of the same type around |
+Multicolor | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
+Replant | 1 | hoe | When you break any crop (including nether wart), it will replant itself automatically |
 Scyther | 2 | hoe | 290 |
 Soul Reaper | 3 | hoe | 290 |
 Splatter | 3 | fishing rod | 290 |
 Striker | 3 | axe | 290 |
-Timber | 1 | axe | 290 |
+Timber | 1 | axe | It allows you to break logs that are connected each other. This means that you are able to chop down<br>an entire tree with it's leaves or roots. This enchantment also work for stripped logs |
 Transmission | 5 | axe | When you hit a mob it has a chance to be randomly teleported around you.<br>the chance increase by 5% per level and it works in all dimansions. |
 Vein-Miner | 1 | pickaxe | When you break an ore block, you will break the entire ore vein that it is connected to. This enchantment<br>also work with fortune and autosmelt |
 
