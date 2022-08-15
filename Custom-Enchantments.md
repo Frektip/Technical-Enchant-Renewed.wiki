@@ -34,7 +34,7 @@ Excavator | 1 | shovel | It allows you to break shovel related blocks in a 3x3 a
 Grand Tilling | 1 | hoe | It creates a 3x3 farmland surface|
 Harvesting+ | 1 | hoe | 290 |
 Haste | 2 | axe<br>pickaxe<br>shovel | 290 |
-Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to<br>break "harder blocks" such as obsidian or ancient debris, you need to break one of those blocks first in order to<br>be able to break others of the same type around |
+Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris, you need to break one of those blocks first in order to<br>be able to break others of the same type around |
 Multicolor | 1 | shears | 290 |
 Replant | 1 | hoe | 290 |
 Scyther | 2 | hoe | 290 |
