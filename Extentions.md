@@ -37,4 +37,4 @@ You can increase the level of certain vanilla enchantments using the Technical A
 
 Now you can continue doing the same process again until you hit the new level limit. You can now apply that exceeded book into items that support that enchantment. Notice that vanilla incompatibilities are still going to be present.
 
-You can find the list of exceeded enchantments [here](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments/_edit)
+You can find the list of exceeded enchantments [here](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
