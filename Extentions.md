@@ -37,26 +37,4 @@ You can increase the level of certain vanilla enchantments using the Technical A
 
 Now you can continue doing the same process again until you hit the new level limit. You can now apply that exceeded book into items that support that enchantment. Notice that vanilla incompatibilities are still going to be present.
 
-The list of exceeded enchantments and their new level is as it follows:
-
-* Efficiency VI
-* Feather Falling V
-* Fire Aspect III
-* Fortune IV
-* Impaling VI
-* Knockback III
-* Looting IV
-* Luck of the sea V
-* Lure IV
-* Piercing VI
-* Power VI
-* Protection V
-* Punch III
-* Respiration III
-* Riptide IV
-* Sharpness VII
-* Sweeping edge V
-* Swift Sneak IV
-* Thorns V
-* Unbreaking V
-
+You can find the list of exceeded enchantments here
