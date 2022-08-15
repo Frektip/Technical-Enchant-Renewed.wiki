@@ -19,7 +19,7 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
   - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
   - [Disenchant system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Disenchant-system)
   - [Technical Anvil Modes](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil-Modes)
-  - Extentions
+  - [Extentions](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Extentions)
   - Admin Commands
 
 * New Enchantments
