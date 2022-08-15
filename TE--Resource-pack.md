@@ -3,7 +3,7 @@ If you add TE+ official resource pack, the Guide Book will get a unique texture 
 Most importantly, all the infomration (guide book, commands, etc...) will get translated if the language is supported. Currently TE+ supports:
 
 * Japanese
-* Snapish
+* Spanish
 * Chinese (partially)
 * Polish
 
