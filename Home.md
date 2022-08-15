@@ -28,6 +28,6 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
   - [Exceeded vanilla books](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
 
 * External Features
-  - Resource Pack
+  - [Resource Pack](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/TE--Resource-pack)
   - Addons
   - Complements
