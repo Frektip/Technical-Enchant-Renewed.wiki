@@ -26,15 +26,15 @@ Xp Boost | 1 | axe<br>sword<br>trident | When you kill a mob, the xp dropped wil
 # Tools
 
 Enchantment | Max Level | Items | Description |
----         |    :---:  | :---: |     :---:     |
-Auto-Smelt | 1 | axe<br>pickaxe<br>shovel | 290 |
-Big Path | 1 | shovel | 290 |
-Chopping | 1 | axe | 290 |
-Excavator | 1 | shovel | 290 |
-Grand Tilling | 1 | hoe | 290 |
+---         |    :---:  | :---: |     :---     |
+Auto-Smelt | 1 | axe<br>pickaxe<br>shovel | Blocks that you break get smelted, inlcuing ores, wood, sand and much more |
+Big Path | 1 | shovel | It creates a 3x3 path surface |
+Chopping | 1 | axe | It allows you to break wood related blocks in a 3x3 area |
+Excavator | 1 | shovel | It allows you to break shovel related blocks in a 3x3 area |
+Grand Tilling | 1 | hoe | It creates a 3x3 farmland surface|
 Harvesting+ | 1 | hoe | 290 |
 Haste | 2 | axe<br>pickaxe<br>shovel | 290 |
-Mining+ | 1 | pickaxe | 290 |
+Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to<br>break "harder blocks" such as obsidian or ancient debris, you need to break one of those blocks first in order to<br>be able to break others of the same type around |
 Multicolor | 1 | shears | 290 |
 Replant | 1 | hoe | 290 |
 Scyther | 2 | hoe | 290 |
@@ -42,8 +42,8 @@ Soul Reaper | 3 | hoe | 290 |
 Splatter | 3 | fishing rod | 290 |
 Striker | 3 | axe | 290 |
 Timber | 1 | axe | 290 |
-Transmission | 5 | axe | 290 |
-Vein-Miner | 1 | pickaxe | 290 |
+Transmission | 5 | axe | When you hit a mob it has a chance to be randomly teleported around you.<br>the chance increase by 5% per level and it works in all dimansions. |
+Vein-Miner | 1 | pickaxe | When you break an ore block, you will break the entire ore vein that it is connected to. This enchantment<br>also work with fortune and autosmelt |
 
 # Armor
 
