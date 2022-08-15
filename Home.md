@@ -25,7 +25,7 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
 * New Enchantments
   - Custom Enchantments
   - [Custom Curses](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Curses)
-  - Exceeded vanilla books
+  - [Exceeded vanilla books](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
 
 * External Features
   - Resource Pack
