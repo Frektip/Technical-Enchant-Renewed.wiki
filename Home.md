@@ -16,7 +16,7 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
   - [Birthday Potion](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Birthday-Potion)
 
 * Main Mechanincs
-  - Enchanting system
+  - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
   - Disenchant system
   - Technical Anvil Modes
   - Extentions
