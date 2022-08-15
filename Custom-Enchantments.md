@@ -38,7 +38,7 @@ Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 a
 Multicolor | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
 Replant | 1 | hoe | When you break any crop (including nether wart), it will replant itself automatically |
 Scyther | 2 | hoe | 290 |
-Soul Reaper | 3 | hoe | 290 |
+Soul Reaper | 3 | hoe | You need to have this hoe in your offhand, it will deal procedural damage to nearby entities.<br>The effective radious increases per enchantment level and your hoe will loose durability over time. You also display some particles when using this enchantment |
 Splatter | 3 | fishing rod | You need to have this fishing rod in your offhand, when right clicking, you will shoot a powerful beam.<br>This beam will ignore the armor and deal a high amount of damage.<br>The beam range increases by 10 blocks per level and the fishing rod loose<br> a lot of durability each time you use it |
 Striker | 3 | axe | If you deal a critical hit to an entity, it has a 25% chance to generate a group of lightning bolts.<br>The amount of lightning bolts increases per enchantment level |
 Timber | 1 | axe | It allows you to break logs that are connected each other. This means that you are able to chop down<br>an entire tree with it's leaves or roots. This enchantment also work for stripped logs |
