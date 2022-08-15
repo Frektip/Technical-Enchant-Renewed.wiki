@@ -23,7 +23,7 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
   - [Admin Commands](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Admin-Commands)
 
 * New Enchantments
-  - Custom Enchantments
+  - [Custom Enchantments](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Enchantments)
   - [Custom Curses](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Curses)
   - [Exceeded vanilla books](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
 
