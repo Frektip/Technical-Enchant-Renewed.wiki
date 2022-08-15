@@ -13,7 +13,7 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
   - [Guide Book](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Guide-Book)
   - [Charged Bookshelf](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Charged-Bookshelf)
   - [Technical Anvil](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil)
-  - Birthday Potion
+  - [Birthday Potion](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Birthday-Potion)
 
 * Main Mechanincs
   - Enchanting system
