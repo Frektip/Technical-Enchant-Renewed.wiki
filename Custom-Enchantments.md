@@ -5,22 +5,22 @@ Some enchantments are so rare that will have a different color in their enchante
 # Weapons
 
 Enchantment | Max Level | Items | Description |
----         |    :---:  | :---: |     :---:     |
-Accuracy Shot | 1 | bow<br>crossbow | 290 |
-Anti Explosion | 1 | bow<br>sword<br>trident | 290 |
-Arachnid | 1 | bow | 290 |
-Attack Speed | 3 | sword<br>trident | 290 |
-Bloody Blade | 1 | sword | 290 |
-Explosive | 1 | bow | 290 |
-Fireball Wave | 1 | crossbow | 290 |
-Last Stand | 1 | sword | 290 |
-Life Steal | 1 | sword | 290 |
-Marine Grace | 2 | trident | 290 |
-Poison Aspect | 3 | sowrd<br>trident | 290 |
-Shock Fangs | 1 | crossbow | 290 |
-Sniper | 1 | crossbow | 290 |
-Waterjet | 1 | trident | 290 |
-Xp Boost | 1 | axe<br>sowrd<br>trident | 290 |
+---         |    :---:  | :---: |     :---     |
+Accuracy Shot | 1 | bow<br>crossbow | Arrows aren't affected by gravity |
+Anti Explosion | 1 | bow<br>sword<br>trident | Nearby tnts and creepers won't explode while holding this item |
+Arachnid | 1 | bow | when the arrow lands it will generate a group of cobwebs |
+Attack Speed | 3 | sword<br>trident | It increases your attack speed +0.3 per level |
+Bloody Blade | 1 | sword | The more obs you kill continuously, the stronger and faster you get |
+Explosive | 1 | bow | The arrows you shoot are going to explode |
+Fireball Wave | 1 | crossbow | When an arrow lands, it creates a ring of fireballs around your target |
+Last Stand | 1 | sword | You become stronger when you're at low hp |
+Life Steal | 1 | sword | When you hit an enemy, part of the damage is turned into health to regenerate yourself |
+Marine Grace | 2 | trident | This enchantment only triggers if your target is in water or during raining or thundering weather<br>When you hit a mob, you have a chance make it spin and go away from you |
+Poison Aspect | 3 | sword<br>trident | When you hit a mib, it will get poisoned. The damage increases by the level of enchantment<br>If you throw a trident, it will also poison the hitted mob |
+Shock Fangs | 1 | crossbow | Arrows that land will generate a group of evoker fangs that give the blindness effect |
+Sniper | 1 | crossbow | It increases the damage that an arrow deals if it travels long distances. You can<br>even one-shot a player with this. |
+Waterjet | 1 | trident | When throwing a trident, if that trident hit a mob, it will send it up to the air |
+Xp Boost | 1 | axe<br>sword<br>trident | When you kill a mob, the xp dropped will be of more value|
 
 
 # Tools
@@ -50,7 +50,7 @@ Vein-Miner | 1 | pickaxe | 290 |
 Enchantment | Max Level | Items | Description |
 ---         |    :---:  | :---: |     :---:     |
 Agility | 3 | boots | 290 |
-Anti Explosion | 1 | helmet | 290 |
+Anti Explosion | 1 | helmet<br>horse armor | Nearby tnts and creepers won't explode while wearing this enchantment |
 Anti-Knockback | 2 | shield | 290 |
 Anti-Venom | 2 | chestplate<br>horse armor | 290 |
 Armored | 2 | elytra | 290 |
@@ -70,88 +70,3 @@ Sky Walk | 1 | boots | 290 |
 Swim+ | 1 | leggings | 290 |
 Time Breaker | 2 | helmet | 290 |
 Turtle Stiffness | 2 | shield | 290 |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
