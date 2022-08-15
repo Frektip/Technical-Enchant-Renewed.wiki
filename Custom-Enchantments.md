@@ -34,7 +34,7 @@ Excavator | 1 | shovel | It allows you to break shovel related blocks in a 3x3 a
 Grand Tilling | 1 | hoe | It creates a 3x3 farmland surface|
 Harvesting+ | 1 | hoe | 290 |
 Haste | 2 | axe<br>pickaxe<br>shovel | While using these items you get hast effect. It increases by 1 per level |
-Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to<br>break "harder blocks" such as obsidian or ancient debris, you need to break one of those blocks<br>first in order to be able to break others of the same type around |
+Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris,<br> you need to break one of those blocks first in order to be able to break others of the same type around |
 Multicolor | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
 Replant | 1 | hoe | When you break any crop (including nether wart), it will replant itself automatically |
 Scyther | 2 | hoe | 290 |
