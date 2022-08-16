@@ -32,7 +32,7 @@ Big Path | 1 | shovel | It creates a 3x3 path surface |
 Chopping | 1 | axe | It allows you to break wood related blocks in a 3x3 area |
 Excavator | 1 | shovel | It allows you to break shovel related blocks in a 3x3 area |
 Grand Tilling | 1 | hoe | It creates a 3x3 farmland surface|
-Harvesting+ | 1 | hoe | 290 |
+Harvesting+ | 1 | hoe | While holding this hoe (in the offhand or mainhand) every 3 minutes you will get vegetation loot.<br>The items chance if you are in the overworld or in the nether. You don't get anything if you're in the end |
 Haste | 2 | axe<br>pickaxe<br>shovel | While using these items you get hast effect. It increases by 1 per level |
 Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris,<br> you need to break one of those blocks first in order to be able to break others of the same type around |
 Multicolor | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
