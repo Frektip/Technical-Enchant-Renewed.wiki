@@ -58,15 +58,15 @@ Auto-Feed | 1 | chestplate | 290 |
 Bright Vision | 1 | helmet | You get permanent night vision effect |
 Dasher | 2 | boots | 290 |
 Flaming Skin | 1 | chestplate | 290 |
-Hardness+ | 3 | shield | 290 |
-Last Life | 1 | leggings | 290 |
-Lava Walker | 1 | boots<br>horse armor | 290 |
-Leaping | 3 | leggings | 290 |
-Life+ | 5 | chestplate | 290 |
-Magnet | 5 | helmet | 290 |
-Peaks | 1 | shield | 290 |
-Recovery | 2 | leggings<br>horse armor | 290 |
-Sky Walk | 1 | boots | Allows you to fly if there is a 4 blocks gap below your feet. To desced just crouch. This enchantment<br>doesn't work while using an elytra, and you will need an 8 block gap to trigger it,<br>if you have leaping enchanted leggings |
+Hardness+ | 3 | shield | IGives 2 armor toughness poits to your shield, increasing +1 per level|
+Last Life | 1 | leggings | This enchantment protects you against death (in most of the cases), when this happens it has a 5 minutes cooldown |
+Lava Walker | 1 | boots<br>horse armor | Allows you to walk above lava sources. It first generate a layer of smooth basalt that<br>is later converted into a layer of basalt to finally return as lava again |
+Leaping | 3 | leggings | Get the leaping effect, it increases per enchantment level |
+Life+ | 5 | chestplate | You gain +2 extra hearts per level when you wear this chestplate |
+Magnet | 5 | helmet | Every item that is in a 7 block radious will get picked up by you |
+Peaks | 1 | shield | When you block an attack, you damage the mob that is trying to just you |
+Recovery | 2 | leggings<br>horse armor | You regenerate a lot faster if you take too much damage |
+Sky Walk | 1 | boots | Allows you to fly if there is a 4 blocks gap below your feet. To desced just crouch. This enchantment<br>doesn't work while using an elytra, and you will need an 8 block gap to trigger it if you have leaping enchanted leggings |
 Swim+ | 1 | leggings | Gain dolphin's grace effect while swimming |
 Time Breaker | 2 | helmet | 290 |
 Turtle Stiffness | 2 | shield | 290 |
