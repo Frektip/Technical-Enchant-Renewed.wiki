@@ -57,7 +57,7 @@ Armored | 2 | elytra | The elytra gets +2 armor poitns per level |
 Auto-Feed | 1 | chestplate | Every 3 minutes, you get feeded automatically |
 Bright Vision | 1 | helmet | You get permanent night vision effect |
 Dasher | 2 | boots | 290 |
-Flaming Skin | 1 | chestplate | 290 |
+Flaming Skin | 1 | chestplate | When you're submerged in lava, if you crouch you have 3 seconds to see clearly under lava.<br>While in this state, you won't be able to move, but can rotate to see your surroundings |
 Hardness+ | 3 | shield | Gives 2 armor toughness poits to your shield, increasing +1 per level|
 Last Life | 1 | leggings | This enchantment protects you against death (in most of the cases), when this happens it has a 5 minutes cooldown |
 Lava Walker | 1 | boots<br>horse armor | Allows you to walk above lava sources. It first generate a layer of smooth basalt that<br>is later converted into a layer of basalt to finally return as lava again |
@@ -68,5 +68,5 @@ Peaks | 1 | shield | When you block an attack, you damage the mob that is trying
 Recovery | 2 | leggings<br>horse armor | You regenerate a lot faster if you take too much damage |
 Sky Walk | 1 | boots | Allows you to fly if there is a 4 blocks gap below your feet. To desced just crouch. This enchantment<br>doesn't work while using an elytra, and you will need an 8 block gap to trigger it if you have leaping enchanted leggings |
 Swim+ | 1 | leggings | Gain dolphin's grace effect while swimming |
-Time Breaker | 2 | helmet | 290 |
+Time Breaker | 2 | helmet | You paralize your enemies. To trigger it you need to crouch for 4 seconds whitout leaving the floor.<br>The effects duration and effective radious increases per enchantment level  |
 Turtle Stiffness | 2 | shield | 290 |
