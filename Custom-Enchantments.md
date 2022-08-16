@@ -49,10 +49,10 @@ Vein-Miner | 1 | pickaxe | When you break an ore block, you will break the entir
 
 Enchantment | Max Level | Items | Description |
 ---         |    :---:  | :---: |     :---:     |
-Agility | 3 | boots | 290 |
+Agility | 3 | boots | It increases your movement speed, 0.33% per level |
 Anti Explosion | 1 | helmet<br>horse armor | Nearby tnts and creepers won't explode while wearing this enchantment |
-Anti-Knockback | 2 | shield | 290 |
-Anti-Venom | 2 | chestplate<br>horse armor | 290 |
+Anti-Knockback | 2 | shield | You get extra knockback resistance, 2.5 per level |
+Anti-Venom | 2 | chestplate<br>horse armor | You get inmune to vanilla damage effects, like poison, wither or slowness. Turtle master potion and other<br>effects caused by other enchantments, aren't nullified by this enchantment |
 Armored | 2 | elytra | 290 |
 Auto-Feed | 1 | chestplate | 290 |
 Bright Vision | 1 | helmet | 290 |
