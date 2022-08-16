@@ -66,7 +66,7 @@ Life+ | 5 | chestplate | 290 |
 Magnet | 5 | helmet | 290 |
 Peaks | 1 | shield | 290 |
 Recovery | 2 | leggings<br>horse armor | 290 |
-Sky Walk | 1 | boots | 290 |
-Swim+ | 1 | leggings | 290 |
+Sky Walk | 1 | boots | Allows you to fly if there is a 4 blocks gap below your feet. To desced just crouch. This enchantment<br>doesn't work while using an elytra, and you will need an 8 block gap to trigger it,<br>if you have leaping enchanted leggings |
+Swim+ | 1 | leggings | Gain dolphin's grace effect while swimming |
 Time Breaker | 2 | helmet | 290 |
 Turtle Stiffness | 2 | shield | 290 |
