@@ -29,5 +29,5 @@ TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it i
 
 * External Features
   - [Resource Pack](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/TE--Resource-pack)
-  - Addons
-  - Complements
+  - [Addons](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
+  - [Complements](https://github.com/Frektip/Technical-Enchant-Complements/wiki/Complement-list)
