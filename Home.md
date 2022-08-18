@@ -4,6 +4,8 @@ This datapack is also known as TE+, and it is "renewed" because the original ver
 
 TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it is really important that you download the correct version of the datapack for the Minecraft version you want.
 
+![frek_hello2](https://user-images.githubusercontent.com/61703259/185483873-2647cd28-d7af-460b-b67d-f4101c3a02ae.png)
+
 
 ## DOWNLOAD
 * [Planet Minecraft](https://www.planetminecraft.com/data-pack/technical-enchant-for-1-17/)
