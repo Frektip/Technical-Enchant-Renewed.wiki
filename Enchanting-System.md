@@ -32,5 +32,6 @@ However, books and items can also get custom curses when using the enchanting ta
 * If the item had a custom Lore on it, when enchanting it will keep it's Lore + the new enchantments Lore.
 * Although the enchantments are random, you can see the "rarity" of each one here:
 
-![teplus_enchantment rariry table](https://user-images.githubusercontent.com/61703259/185147368-ab0bf33c-c046-4fd0-98f1-97ca25bc5ef4.jpg)
+
+![teplus_enchantment rariry table](https://user-images.githubusercontent.com/61703259/193377440-3fe4298b-59bb-4e09-9093-027aa3d6a6d1.jpg)
 
