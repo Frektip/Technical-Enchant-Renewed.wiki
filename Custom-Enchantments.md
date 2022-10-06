@@ -37,7 +37,7 @@ Haste | 2 | axe<br>pickaxe<br>shovel | While using these items you get hast effe
 Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris,<br> you need to break one of those blocks first in order to be able to break others of the same type around |
 Multicolor | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
 Replant | 1 | hoe | When you break any crop (including nether wart), it will replant itself automatically |
-Scyther | 2 | hoe | It allows you to break hoe related blocks in a 3x3 surface, including crops.<br>Whe used with "silk touch", it prevents breaking delicate blocks such as leaves or sculk |
+Scyther | 2 | hoe | It allows you to break hoe related blocks in a 3x3 or 5x5 surface, including crops and vegetation. |
 Soul Reaper | 3 | hoe | You need to have this hoe in your offhand, it will deal procedural damage to nearby entities.<br>The effective radious increases per enchantment level and your hoe will loose durability over time. You also display some particles when using this enchantment |
 Splatter | 3 | fishing rod | You need to have this fishing rod in your offhand, when right clicking, you will shoot a powerful beam.<br>This beam will ignore the armor and deal a high amount of damage.<br>The beam range increases by 10 blocks per level and the fishing rod loose<br> a lot of durability each time you use it |
 Striker | 3 | axe | If you deal a critical hit to an entity, it has a 25% chance to generate a group of lightning bolts.<br>The amount of lightning bolts increases per enchantment level |
