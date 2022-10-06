@@ -57,7 +57,7 @@ Armored | 2 | elytra | The elytra gets +2 armor poitns per level |
 Auto-Feed | 1 | chestplate | Every 3 minutes, you get feeded automatically |
 Bright Vision | 1 | helmet | You get permanent night vision effect |
 Dasher | 2 | boots | If you sprint for 5 seconds straight (without leaving the ground), you generate a trail that will damage nearby mobs, but not yourself.<br>The duration of the trails increases +5 seconds per enchantment level |
-Flaming Skin | 1 | chestplate | When you're submerged in lava, if you crouch you have 3 seconds to see clearly under lava.<br>While in this state, you won't be able to move, but can rotate to see your surroundings |
+Flaming Skin | 1 | chestplate | When you accumulate too much damage constantly you will generate a "fire aura" that affects any mob in a 15 block area. When this happens, you will gain fire resistance and the armor and helnd items from the affected entities will have chance to lose their durability. |
 Hardness+ | 3 | shield | Gives 2 armor toughness poits to your shield, increasing +1 per level|
 Last Life | 1 | leggings | This enchantment protects you against death (in most of the cases), when this happens it has a 5 minutes cooldown |
 Lava Walker | 1 | boots<br>horse armor | Allows you to walk above lava sources. It first generate a layer of smooth basalt that<br>is later converted into a layer of basalt to finally return as lava again |
