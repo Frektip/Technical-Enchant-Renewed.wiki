@@ -5,10 +5,10 @@ Most importantly, all the infomration (guide book, commands, etc...) will get tr
 * Japanese
 * Spanish
 * Portuguese
-* Chinese (partially)
+* Chinese
 * Polish  (partially)
 * French  (partially)
 
 If you wan't your language to be supported considering sending me a message through discord and I'll check it. You can go to assets/teplus/lang/template and use that file to start translating it to your language (there is a lot of information though).
 
-You can download the resource pack [here](https://www.dropbox.com/s/lfk4edwlo2zgagm/teplus_repack_v7.2.1.zip?dl=1)
+You can download the resource pack [here](https://www.dropbox.com/s/8ez2w9776f3oygv/teplus_repack_v7.2.2.zip?dl=1)
