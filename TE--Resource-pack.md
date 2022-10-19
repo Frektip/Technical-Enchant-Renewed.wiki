@@ -11,4 +11,4 @@ Most importantly, all the infomration (guide book, commands, etc...) will get tr
 
 If you wan't your language to be supported considering sending me a message through discord and I'll check it. You can go to assets/teplus/lang/template and use that file to start translating it to your language (there is a lot of information though).
 
-You can download the resource pack [here](https://www.dropbox.com/s/uapgvygcrl7374f/teplus_repack_v7-2-3.zip?dl=1)
+You can download the resource pack [here](https://www.dropbox.com/s/twduc0miegsygcv/teplus_repack_7-2-3.zip?dl=1)
