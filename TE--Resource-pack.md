@@ -6,8 +6,7 @@ Most importantly, all the infomration (guide book, commands, etc...) will get tr
 * Spanish
 * Portuguese
 * Chinese
-* Polish  (partially)
-* French  (partially)
+* Thai
 
 If you wan't your language to be supported considering sending me a message through discord and I'll check it. You can go to assets/teplus/lang/template and use that file to start translating it to your language (there is a lot of information though).
 
