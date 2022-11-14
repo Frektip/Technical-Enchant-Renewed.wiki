@@ -11,7 +11,8 @@ Checkout the [Chinese | [中文]](https://github.com/Jeffrey13125648/Technical-E
 
 ## DOWNLOAD
 * [Planet Minecraft](https://www.planetminecraft.com/data-pack/technical-enchant-for-1-17/)
-* ???
+* [Curse Forge](https://www.curseforge.com/minecraft/mc-mods/technical-enchant)
+* [Modrinth](https://modrinth.com/mod/technical-enchant%2B)
 
 ## **INDEX**
 
