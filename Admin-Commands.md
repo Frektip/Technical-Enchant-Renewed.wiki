@@ -18,7 +18,7 @@ This command will uninstall the datapack safely from your world as well as its o
 
 ***
 
-`/function enchantplus:heldenchant/set/<enchantment>`
+`/function enchantplus:heldenchant/apply/<enchantment>`
 
 You need to hold an enchantable item in your mainhand and select a valid enchantment. If not, you will get an error message. 
 * You can enchant horse armor with Frost Walker using this command. 
