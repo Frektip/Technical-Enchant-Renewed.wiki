@@ -20,7 +20,7 @@ Poison Aspect | 3 | sword<br>trident | When you hit a mib, it will get poisoned.
 Shock Fangs | 1 | crossbow | Arrows that land will generate a group of evoker fangs that give the blindness effect |
 Sniper | 1 | crossbow | It increases the damage that an arrow deals if it travels long distances. You can<br>even one-shot a player with this. |
 Waterjet | 1 | trident | When throwing a trident, if that trident hit a mob, it will send it up to the air |
-Xp Boost | 1 | axe<br>sword<br>trident | When you kill a mob, the xp dropped will be of more value|
+Xp Boost | 3 | axe<br>sword<br>trident | When you kill a mob, the xp dropped will be of more value|
 
 
 # Tools
