@@ -1,4 +1,4 @@
-This is the main currency and first trade of any Advanced Enchanter
+This is the main currency and first trade of any [Advanced Enchanter](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Extensions#advanced-enchanters)
 
 It's quantity vary depending on the enchantment the Advanced Enchanter is selling
 
