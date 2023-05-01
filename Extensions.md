@@ -44,9 +44,18 @@ You can find the list of exceeded enchantments [here](https://github.com/Frektip
 This feature will allow librarians to sell custom enchantments!
 
 To create one you need to place a [charged bokshelf](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Charged-Bookshelf) below it's workstation.
-This will ONLY work for new villagers, obviously
+This will ONLY work for new villagers, obviously.
 
+After this the first and only trade will be a [Polished Lapis](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Polished-Lapis), so trade with it a bit to level it up. In total you can level the Advanced Enchanter 3 times + 1 extra one if you're lucky.
 
+ - Level 1: A random Low Enchantment
+ - Level 2: A random Average Enchantment
+ - Level 3: A random Strong Enchantment with a 30% to get a custom curse
+ - Level 4 (25%): A special trade between an [isolated core](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Isolated-Core) and a [blessed orb](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Blessed-Orb)
+
+Each trade will have a different price (a bit random) depending on the rarity of the enchantment. However, you will notice that it sells a [Page of Power](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Page-of-Power) instead of an enchanted book.
+
+Important to mention that not every enchantment can be sold by an Advanced Enchanter.
 
 
 
