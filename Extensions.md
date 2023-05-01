@@ -1,10 +1,10 @@
 These are several features from the datapack that you can toggle on/off and change their behaviour using Admin commands. Extentions try to add interesting features to your gameplay when using TE+.
 
-# Mob use [disabled by default]
+# Mob use - [disabled by default]
 
 Most hostile mobs will be able to use custom enchanted gear. Inluding armor, weapons and some tools enchantments. However, their use may be a bit different due to "obvious" limitations. Keep in mind that there are some cases that only an specific type of mob can use an specific enchantment; like the skeleton, that is able to use custom bow enchantments, but not crossbow enchantments.
 
-# Mob spawn [disabled by default]
+# Mob spawn - [disabled by default]
 
 Now, every few often, some hostile mobs will spawn with custom enchanted gear. This gear can be from any material excluding netherite. These mobs can spawn with different gear, each one with one or more custom enchantments. So you can get very lucky and encounter a fully enchanted mob!
 
@@ -38,3 +38,16 @@ You can increase the level of certain vanilla enchantments using the Technical A
 Now you can continue doing the same process again until you hit the new level limit. You can now apply that exceeded book into items that support that enchantment. Notice that vanilla incompatibilities are still going to be present.
 
 You can find the list of exceeded enchantments [here](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
+
+# Advanced Enchanters
+
+This feature will allow librarians to sell custom enchantments!
+
+To create one you need to place a [charged bokshelf](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Charged-Bookshelf) below it's workstation.
+This will ONLY work for new villagers, obviously
+
+
+
+
+
+
