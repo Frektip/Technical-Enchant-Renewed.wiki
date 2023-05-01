@@ -22,6 +22,8 @@ Checkout the [Chinese | [中文]](https://github.com/Jeffrey13125648/Technical-E
   - [Technical Anvil](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil)
   - [Birthday Potion](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Birthday-Potion)
   - [Polished Lapis](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Polished-Lapis)
+  - [Blessed Orb](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Blessed-Orb)
+  - [Isolated Core]()
 
 * Main Mechanincs
   - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
