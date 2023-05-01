@@ -7,6 +7,15 @@ You can't get this output until you confirm it by pressing the above item. If yo
 
 If you got the levels, the input items will get deleted and you will get the desided output item.
 
+## Xp required
+
+The technical anvil uses a similar formula as vanilla does but without limits to enchant your items!
+
+There more enchantments (and the higher level are they), the more expensive will be to upgrade your item. It is highly recommended that you 
+enchant your item with TE+ enchantments first and after that apply vanilla enchantments, otherwise you may need to create a good xp farm.
+
+Important to mention that by using the Config Menu, you can modify the base value that is increased exponentially each time you use the Technical Anvil.
+
 # Extracting Mode
 
 This mode allows you to get custom enchantments from a custom enchanted item at no cost! Just keep in mind that you can't extract vanilla enchantments and custom curses. This mode also serves as a disenchant system in some way.
