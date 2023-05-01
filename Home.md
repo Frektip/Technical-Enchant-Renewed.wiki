@@ -26,7 +26,7 @@ Checkout the [Chinese | [中文]](https://github.com/Jeffrey13125648/Technical-E
   - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
   - [Disenchant system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Disenchant-system)
   - [Technical Anvil Modes](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil-Modes)
-  - [Extentions](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Extentions)
+  - [Extensions](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Extentions)
   - [Admin Commands](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Admin-Commands)
 
 * New Enchantments
