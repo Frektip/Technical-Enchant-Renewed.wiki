@@ -41,4 +41,4 @@ Checkout the [Chinese | [中文]](https://github.com/Jeffrey13125648/Technical-E
 * External Features
   - [Resource Pack](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/TE--Resource-pack)
   - [Addons](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
-  - [Complements](https://github.com/Frektip/Technical-Enchant-Complements/wiki/Complement-list)
+  - [Complement Creator](https://github.com/KendallP4299/TEPlus-Complement-Creator)
