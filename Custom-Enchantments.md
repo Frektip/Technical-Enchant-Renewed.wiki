@@ -7,19 +7,19 @@ Some enchantments are so rare that will have a different color in their enchante
 Enchantment | Max Level | Items | Description |
 ---         |    :---:  | :---: |     :---     |
 Accuracy Shot | 1 | bow<br>crossbow | Arrows aren't affected by gravity |
-Anti Explosion | 1 | bow<br>sword<br>trident | Nearby tnts and creepers won't explode while holding this item |
-Arachnid | 1 | bow | when the arrow lands it will generate a group of cobwebs |
-Attack Speed | 3 | sword<br>trident | It increases your attack speed +0.3 per level |
-Bloody Blade | 1 | sword | The more obs you kill continuously, the stronger and faster you get |
+Anti Explosion | 1 | bow<br>sword<br>trident | Nearby TNT's and creepers won't explode while holding this item |
+Arachnid | 1 | bow | When the arrow lands it will generate a group of cobwebs |
+Attack Speed | 3 | sword<br>trident | It increases your attack speed by +0.3 per level |
+Bloody Blade | 1 | sword | The more mobs you kill continuously, the stronger and faster you get |
 Explosive | 1 | bow | The arrows you shoot are going to explode |
 Fireball Wave | 1 | crossbow | When an arrow lands, it creates a ring of fireballs around your target |
-Last Stand | 1 | sword | You become stronger when you're at low hp |
+Last Stand | 1 | sword | You become stronger when you're at low HP |
 Life Steal | 1 | sword | When you hit an enemy, part of the damage is turned into health to regenerate yourself |
 Marine Grace | 2 | trident | This enchantment only triggers if your target is in water or during raining or thundering weather<br>When you hit a mob, you have a chance make it spin and go away from you |
-Poison Aspect | 3 | sword<br>trident | When you hit a mib, it will get poisoned. The damage increases by the level of enchantment<br>If you throw a trident, it will also poison the hitted mob |
+Poison Aspect | 3 | sword<br>trident | When you hit a mob, it will get poisoned. The damage increases by the level of enchantment<br>If you throw a trident, it will also poison the hitted mob |
 Shock Fangs | 1 | crossbow | Arrows that land will generate a group of evoker fangs that give the blindness effect |
 Sniper | 1 | crossbow | It increases the damage that an arrow deals if it travels long distances. You can<br>even one-shot a player with this. |
-Waterjet | 1 | trident | When throwing a trident, if that trident hit a mob, it will send it up to the air |
+Waterjet | 1 | trident | When throwing a trident, if that trident hits a mob, it will send it up to the air |
 Xp Boost | 3 | axe<br>sword<br>trident | When you kill a mob, the xp dropped will be of more value|
 
 
@@ -27,23 +27,23 @@ Xp Boost | 3 | axe<br>sword<br>trident | When you kill a mob, the xp dropped wil
 
 Enchantment | Max Level | Items | Description |
 ---         |    :---:  | :---: |     :---     |
-Auto-Smelt | 1 | axe<br>pickaxe<br>shovel | Blocks that you break get smelted, inlcuing ores, wood, sand and much more |
+Auto-Smelt | 1 | axe<br>pickaxe<br>shovel | Blocks that you break get smelted, incluing ores, wood, sand and much more |
 Big Path | 1 | shovel | It creates a 3x3 path surface |
 Chopping | 1 | axe | It allows you to break wood related blocks in a 3x3 area |
 Excavator | 1 | shovel | It allows you to break shovel related blocks in a 3x3 area |
 Grand Tilling | 1 | hoe | It creates a 3x3 farmland surface|
-Harvesting+ | 1 | hoe | While holding this hoe (in the offhand or mainhand) every 3 minutes you will get vegetation loot.<br>The items chance if you are in the overworld or in the nether. You don't get anything if you're in the end |
-Haste | 2 | axe<br>pickaxe<br>shovel | While using these items you get hast effect. It increases by 1 per level |
+Harvesting+ | 1 | hoe | While holding this hoe (in the offhand or mainhand) every 3 minutes you will get vegetation loot.<br>The items change if you are in the overworld or in the nether. You don't get anything if you're in the end |
+Haste | 2 | axe<br>pickaxe<br>shovel | While using these items you get haste effect. It increases by 1 per level |
 Mining+ | 1 | pickaxe | It allows you to break pickaxe related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris,<br> you need to break one of those blocks first in order to be able to break others of the same type around<br><br>  _Incompatible with: Vein Miner_|
 Multicolor | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
 Replant | 1 | hoe | When you break any crop (including nether wart), it will replant itself automatically |
 Scyther | 2 | hoe | It allows you to break hoe related blocks in a 3x3 or 5x5 surface, including crops and vegetation. |
-Soul Reaper | 3 | hoe | You need to have this hoe in your offhand, it will deal procedural damage to nearby entities.<br>The effective radious increases per enchantment level and your hoe will loose durability over time. You also display some particles when using this enchantment |
+Soul Reaper | 3 | hoe | You need to have this hoe in your offhand, it will deal procedural damage to nearby entities.<br>The effective radius increases per enchantment level and your hoe will loose durability over time. You also display some particles when using this enchantment |
 Splatter | 3 | fishing rod | You need to have this fishing rod in your offhand, when right clicking, you will shoot a powerful beam.<br>This beam will ignore the armor and deal a high amount of damage.<br>The beam range increases by 10 blocks per level and the fishing rod loose<br> a lot of durability each time you use it |
 Striker | 3 | axe | If you deal a critical hit to an entity, it has a 25% chance to generate a group of lightning bolts.<br>The amount of lightning bolts increases per enchantment level |
-Timber | 1 | axe | It allows you to break logs that are connected each other. This means that you are able to chop down<br>an entire tree with it's leaves or roots. This enchantment also work for stripped logs |
-Transmission | 5 | axe | When you hit a mob it has a chance to be randomly teleported around you.<br>the chance increase by 5% per level and it works in all dimansions. |
-Vein-Miner | 1 | pickaxe | When you break an ore block, you will break the entire ore vein that it is connected to. This<br>enchantment also work with fortune and autosmelt at the same time<br><br>  _Incompatible with Mining+_ |
+Timber | 1 | axe | It allows you to break logs that are connected to each other. This means that you are able to chop down<br>an entire tree with it's leaves or roots. This enchantment also work for stripped logs |
+Transmission | 5 | axe | When you hit a mob it has a chance to be randomly teleported around you.<br>The chance increases by 5% per level and it works in all dimansions. |
+Vein-Miner | 1 | pickaxe | When you break an ore block, you will break the entire ore vein that it is connected to. This<br>enchantment also works with fortune and autosmelt at the same time<br><br>  _Incompatible with Mining+_ |
 
 # Armor
 
