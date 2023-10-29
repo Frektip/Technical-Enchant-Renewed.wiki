@@ -4,4 +4,4 @@
 
 The charged bookshelf particles will change depending on the rarity of the enchantment you get when using the enchanting table.
 
-**Usage:** Charged bookshelves are used to increase the "enchanting setup" of your enchanting table. You just need to place the carged bookshelves around the enchanting table as you do it in vanilla. 
+**Usage:** Charged bookshelves are used to increase the "enchanting setup" of your enchanting table. You just need to place the charged bookshelves around the enchanting table as you do it in vanilla. 
