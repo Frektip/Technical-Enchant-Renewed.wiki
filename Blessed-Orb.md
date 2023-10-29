@@ -4,4 +4,4 @@ If you're lucky enough to get one, this item allow you to convert "almost" any m
 
 To do this, just punch the desired mob while holding this item and it will randomly get buffs and an enchantment when killed.
 
-You can only get 3 of this items per villager, so use it wisely.
+The maximum trade amount per villager is 3,  so use it wisely.
