@@ -19,7 +19,7 @@ Each Tier has a minimum Xp level requirement in order to have a chance to access
 
 Before start enchanting you need to charge your enchanting table. Each Tier increase the max capacity that the enchanting table supports by 100.
 
-You can check how many charge is available by *sneaking* near the enchanting table.
+You can check how much charge is available by *sneaking* near the enchanting table.
 
 In order to increase the base charge, you just need to throw some lapis on the enchanting table. Each time you do this, the charge will increase 3 units
 per lapis lazuli. However you can change how much charge is added as well as which item is required to increase the base charge with the Config Menu.
@@ -44,7 +44,7 @@ However, books and items can also get custom curses when using the enchanting ta
 
 * If you disable some enchantments, you will also make them to be impossible to get through this enchanting system.
 * When enchanting items, you will also enchant them with vanilla enchantments.
-* Items and Books can only the enchanted once, if you want to try again you need to disenchant them.
+* Items and Books can only be enchanted once, if you want to try again you need to disenchant them.
 * When using an enchanting setup, the lapis lazuli items on top the enchanting table will rotate faster.
 * If the item had a custom Lore on it, when enchanting it will keep it's Lore + the new enchantments Lore.
 * Although the enchantments are random, you can see the "rarity" of each one here:
