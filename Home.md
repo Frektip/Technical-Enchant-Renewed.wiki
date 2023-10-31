@@ -25,7 +25,7 @@ Checkout the [Chinese | [中文]](https://github.com/Jeffrey13125648/Technical-E
   - [Blessed Orb](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Blessed-Orb)
   - [Isolated Core](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Isolated-Core)
   - [Page of Power](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Page-of-Power)
-  - [Experience Crystal](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Page-of-Power)
+  - [Experience Crystal](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Experience-Crystal)
 
 * Main Mechanincs
   - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
