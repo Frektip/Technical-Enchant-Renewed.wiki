@@ -1,4 +1,4 @@
-These are several features from the datapack that you can toggle on/off and change their behaviour using Admin commands. Extentions try to add interesting features to your gameplay when using TE+.
+These are several features from the datapack that you can toggle on/off and change their behaviour using Admin commands. Extensions try to add interesting features to your gameplay when using TE+.
 
 # Mob use - [disabled by default]
 
@@ -27,7 +27,7 @@ This mob has a chance to drop a custom enchanted book when killed with at least 
 
 Every vanilla structure has a 30% chance to generate loot with a custom enchanted book. This book can also have a 10% chance to be a custom curse. 
 
-You need to know that this extention uses a different system, because it doesn't overwrite vanilla chests loot-table, so it should be compatible with other datapacks or mods that tweak the vanilla loot-table. 
+You need to know that this extension uses a different system, because it doesn't overwrite vanilla chests loot-table, so it should be compatible with other datapacks or mods that tweak the vanilla loot-table. You can even add custom loot-tables from other datapacks or mods and adjust any enchantment for your needs!
 
 However is very IMPORTANT to open the chest first and generate the loot, rather than just breaking the loot-chest before opening it. Otherwise you won't get a custom enchanted book, no matter you do!
 
