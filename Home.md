@@ -2,7 +2,7 @@
 
 This datapack is also known as TE+, and it is "renewed" because the original version was made by Hardel. However, this datapack is completelly different, with tons of original content to improve the experience while using this datapack.
 
-TE+ is currently available for Minecraft 1.17.x, 1.18.x and 1.19.x. However it is really important that you download the correct version of the datapack for the Minecraft version you want.
+TE+ is currently available for Minecraft 1.17.x, 1.18.x, 1.19.x and 1.20.x. However it is really important that you download the correct version of the datapack for the Minecraft version you want.
 
 Checkout the [Chinese | [中文]](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki) version of the same wiki, made by Jeffrey131313
 
