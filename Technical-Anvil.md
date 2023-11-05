@@ -1,4 +1,4 @@
-This is one of the most important items in TE+. You can obtain it by throwing an UNDAMAGED anvil on an enchanting table while having 8 lapis blocks in your inventory.
+This is one of the most important items in TE+. You can obtain it by throwing an UNDAMAGED anvil on an enchanting table while having 8 **lapis blocks** in your inventory.
 
 Once you place it down, you will generate a new working station. You can remove it by aiming at the slab hitbox and just break it to get back the item form.
 
